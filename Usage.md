@@ -1,5 +1,3 @@
-# Usage
-
 Here is an image of the keyboard layout:
 
 ![image](https://github.com/user-attachments/assets/1a140668-b2b4-442d-822d-aa1cc240bf99)
